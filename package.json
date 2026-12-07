@@ -1,0 +1,20 @@
+{
+  "name": "chibi-gotchi",
+  "version": "1.0.0",
+  "description": "Animated pixel-art chibi Tamagotchi SVGs for GitHub profile READMEs driven by commit activity",
+  "type": "module",
+  "scripts": {
+    "build": "node src/generate.mjs",
+    "update": "node src/update.mjs"
+  },
+  "keywords": [
+    "github-profile",
+    "readme",
+    "svg",
+    "pixel-art",
+    "tamagotchi",
+    "chibi"
+  ],
+  "author": "Javier Amado",
+  "license": "MIT"
+}

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 248" width="280" height="248" fill="none">
+<style>
+@keyframes f0{0%,28%{opacity:1}28.1%,100%{opacity:0}}
+@keyframes f1{0%,28%{opacity:0}28.1%,52%{opacity:1}52.1%,76%{opacity:0}76.1%,100%{opacity:1}}
+@keyframes f2{0%,52%{opacity:0}52.1%,76%{opacity:1}76.1%,100%{opacity:0}}
+@keyframes hop{0%,52%,76%,100%{transform:translateY(0)}64%{transform:translateY(-5px)}}
+@keyframes breathe{0%,100%{transform:translateY(0)}50%{transform:translateY(2px)}}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-2px)}75%{transform:translateX(2px)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+@keyframes p0{0%,32%{opacity:1}33.4%,100%{opacity:0}}
+@keyframes p1{0%,33.3%{opacity:0}33.4%,65.5%{opacity:1}66.7%,100%{opacity:0}}
+@keyframes p2{0%,66.6%{opacity:0}66.7%,99%{opacity:1}100%{opacity:0}}
+@keyframes led{0%,100%{opacity:1}50%{opacity:0.45}}
+.f0{animation:f0 3.4s steps(1) infinite}
+.f1{animation:f1 3.4s steps(1) infinite}
+.f2{animation:f2 3.4s steps(1) infinite}
+.sp-happy{animation:hop 3.4s ease-in-out infinite}
+.sp-sleepy{animation:breathe 2.6s ease-in-out infinite}
+.sp-angry{animation:shake 0.36s steps(2) infinite}
+.bub{animation:bob 2.4s ease-in-out infinite}
+.p0{animation:p0 9.6s linear infinite}
+.p1{animation:p1 9.6s linear infinite}
+.p2{animation:p2 9.6s linear infinite}
+.led{animation:led 1.8s ease-in-out infinite}
+</style>
+<defs>
+<linearGradient id="sh" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#e2e8f0"/>
+<stop offset="100%" stop-color="#cbd5e1"/>
+</linearGradient>
+</defs>
+<rect x="2" y="2" width="276" height="244" rx="22" fill="url(#sh)" stroke="#64748b" stroke-width="2.5"/>
+<rect x="16" y="14" width="248" height="168" rx="14" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+<circle class="led" cx="30" cy="28" r="4" fill="#60a5fa"/>
+<text x="40" y="32" fill="#cbd5e1" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" font-weight="700">POCKET</text>
+<text x="250" y="32" text-anchor="end" fill="#f9a8d4" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">♥♥♥♡♡</text>
+<rect x="26" y="40" width="228" height="132" rx="10" fill="#0f172a"/>
+
+    <g class="bub">
+      <rect x="46" y="48" width="188" height="22" rx="6" fill="#1e293b" stroke="#f472b6" stroke-width="1"/>
+      <text class="p0" x="140" y="63" text-anchor="middle" fill="#fce7f3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">(－ω－) zzz...</text>
+      <text class="p1" x="140" y="63" text-anchor="middle" fill="#fce7f3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">soñando con código...</text>
+      <text class="p2" x="140" y="63" text-anchor="middle" fill="#fce7f3" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">despiértame con push</text>
+    </g>
+
+      <g class="sp-sleepy">
+        <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAABgCAMAAADVRocKAAAACXBIWXMAAAAAAAAAAQCEeRdzAAADAFBMVEUAAAABAQEBAQQBAgYCBQcDAgIFAwcJCAwLAwIPDxQYGycfGR0jIywmJzIoLTkoQEwqOUYuQk8xO0Y3OUBCQEpER1NIMihMRkxMVF1RV2F3X2CAgYyEZmqFXmWWeWmgj464i3HAoJDHsKLMu6jTw7Po2srpwqXtx6zv5dTv59Tw4crw6dXxy672z7X41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41Yn41YkA/wBdIPD6AAABAHRSTlP///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////8AU/cHJQAABcFJREFUeJztmWt3ojoUhs0FAoFERKhAUbmjVfv//13P3oF2nLVOpSP2m+9UbUe7n+xrAl18/LIWT8AT8AQ8AU/AE/AEPAFPwBPweACllNFR/DcA3OKWtQCRhfVwAJi2msPpeDye4OnUNFz8jPEjAISkOqFhY39UXdMHASxSGutfpg3pdDxVVDwEQJxyiMyX/dMIcH4QpWmAaNph+ccvxGes6lc2H8Dav9b+xwcE5A8AiPav8KMOb4dB1XyAZdXXtWNif2zrUVVuzQSQujImxyTDvwpUt2+oQ2PNrCJXZH2DxovTwcSp+VuZO23/JkA4+7bFxe/e3owPTV23oAajU9XNdAImANwBU8e6KE5l93ZsqrpubM75wowjsmB6bqNxC0zWu3dUs1sTS/AkRSVJYh7Dx15R9wEIlsonQMGwZghIBsQXYA+6D8AMoHx/L947QoQCkxptD+aBk0Rk/Oh9AChTSEKZZY7DtbGaKjQLhpMhUtEwjLL99yZuA1hVVgAQgmtjOFHD+qMxTLFrKjX93oGpTmaEUpPaJIxx0SoIMTbBVx4wRq/6hoUJAKewTFx1GsbwUKWn0bbWGgMWrFLyoe+vIqMk0QEGI4ySOMuq/BVjpLMsTg0AdrVwtVqFdwJYoHG5YDIOwni9L+qy0uhBUeJ/AmByy5kAYFFCOKBulO/X3bnv+r0KEFBJrcMwnhwXtwE0xYSa8tHZbh1F0bnvy1etld9XDQC+GuFuQDJWjFJ56Sml2vO5fPV93zufWw/CNnmyuDkqKBaiKZtU91XR92dUP76eC1/PChGNjX2dmMIcjY4vA4jJZA6AxdhMQ8UD4HJBq+bpPHx/5jKZUUUYnyAdAJDkrtygzV0BPvRFB8+XnfCTGUkmCTZBGgwAv6sLi1ikvZgkeIQQpxd+OgcQAyCKA3/0oKs2IBObvtu8gHpbJh/uxMZ8I0RKaQhQIMMQcqGbq/QOhdT3VKYpt+8HxEkM0lKaOZp/me+KoZ72ro5SPnE0ulFFPEL7cQQjAQFpcd0D0G+VWENv0/sBDH49Bog2087PSrSPX0O9VjWF0bGmE718q9HWm3xwQmLFalFicZ7LlwxrtBQ2vDlnFrF0s8k3mATtp3HiSknUS3WBEuq6wvesDXgX+RMp/h7AP1SWZdtok8VSBrD5Kqgn6b2MUr503Qi2Zi0mDl/fARZ+tAVF4ISwIUJ0uVop6VJqOdxeLKRUhEXw7tq+M8nZ9o9yQvkKpTVcHOxlcjj4lC6IlaOy22n4DuB4sPyXT8AK1r9cwjOzHUeAS8Jq20OCH3Kc+zzgXp5/ArYkXIJ5UMy541iOSB0HOiIl8CF7YmDfmEUk2/7xYLkM1MrlssVO3okCaqkvtbeYUaZWvsUAIIAjQDEGjrS4GVyy6nwWjh3409fi3wNsqNJMuHk+AALFebAM2u6M1zZV3wshtDcH8IHjnzgIsAEg9RLjtN91kGYPUgEtt41mAYwbTr51LJuL5aCAWRYOvNTDqdSVyaxTBcqNXqyFxTmWKdiX3MkB0O+z7AIv1X7myQ5ECSULItA+PIjwYBR1fd+6Zu+s5wNQJNAM+oBzmp/BOgIap6zgHKYeA6BhEMDlpS8gs5ddt/NAUEQI8NndW+aVGAaHUCkcPKxc9r6U0hYCTpBKWffvaNcESogtfe5AhHaexKXDRaePmrFlXgNsKX2tuVWWla2VRjE2ACay8A8AyKhTliVF1CdAPcYDIuFqA44vbABIAxhD5Pv37QfX5qnQw5o9aZXFnrr4A2YBPYA6mguwqItR96WQUqRZZiNAaQPw4Z3bv/0jgFm/C7GRkkI/uLB6RFA1fHNzHv30xiyhrhwFHaFMISlwTYVhoMQNxI/vXS8os22bMxtawrgExzrtMx2FITj3AADeeWfGlWsARUDwEMCVXKqCIARA4Ft464tYNwrpvj9Q2AwDxmz2gBuz/yvK2BiyXwL8g34d8B9L+g9n5A2J+QAAAABJRU5ErkJggg==" x="94" y="74" width="92" height="92" style="image-rendering:pixelated"/>
+      </g>
+<rect x="44" y="194" width="12" height="36" rx="3" fill="#1e293b"/>
+<rect x="32" y="206" width="36" height="12" rx="3" fill="#1e293b"/>
+<circle cx="50" cy="212" r="3" fill="#334155"/>
+<g opacity="0.35" transform="rotate(-14 140 212)">
+<rect x="128" y="202" width="4" height="20" rx="2" fill="#1e293b"/>
+<rect x="138" y="202" width="4" height="20" rx="2" fill="#1e293b"/>
+<rect x="148" y="202" width="4" height="20" rx="2" fill="#1e293b"/>
+</g>
+<circle cx="212" cy="218" r="10" fill="#be185d" stroke="#831843" stroke-width="1.5"/>
+<circle cx="238" cy="206" r="10" fill="#be185d" stroke="#831843" stroke-width="1.5"/>
+</svg>
