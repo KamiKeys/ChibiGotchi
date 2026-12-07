@@ -36,7 +36,8 @@ Cambia `pocket` por `pager`, `cyberdeck` o `pixelos`, `happy` por `sleepy` o `an
    - `GOTCHI_DEVICE`: `pocket` | `pager` | `cyberdeck` | `pixelos`
    - `GOTCHI_LANG`: `es` | `en` (o cualquier archivo JSON que añadas en `locales/`)
 3. Activa permisos de escritura en *Settings → Actions → General → Workflow permissions → Read and write permissions*.
-4. Añade `<img src="./assets/chibi-gotchi.svg" alt="ChibiGotchi" />` a tu `README.md`.
+4. *(Opcional)* Para que cuenten también tus commits privados sin exponer nombres de repos ni código, activa *Settings → Profile → Contributions & Activity → Include private contributions on my profile*.
+5. Añade `<img src="./assets/chibi-gotchi.svg" alt="ChibiGotchi" />` a tu `README.md`.
 
 ## Personalizar frases o generar en local
 
