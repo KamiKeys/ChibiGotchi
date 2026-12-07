@@ -26,9 +26,17 @@ function renderSpriteStage({ mood, frames, x, y, size }) {
         <image href="data:image/png;base64,${frames[3]}" x="${x}" y="${y}" width="${size}" height="${size}" style="image-rendering:pixelated"/>
       </g>`;
   }
+  const ax = Math.round(x + size * 0.72);
+  const ay = Math.round(y + size * 0.25);
   return `
     <g class="sp-angry">
       <image href="data:image/png;base64,${frames[4]}" x="${x}" y="${y}" width="${size}" height="${size}" style="image-rendering:pixelated"/>
+    </g>
+    <g transform="translate(${ax},${ay})">
+      <g class="anger">
+        <path d="M-2,-7 H-2 V-2 H-7 M2,-7 H2 V-2 H7 M-7,2 H-2 V7 M7,2 H2 V7" stroke="#450a0a" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter"/>
+        <path d="M-2,-7 H-2 V-2 H-7 M2,-7 H2 V-2 H7 M-7,2 H-2 V7 M7,2 H2 V7" stroke="#ef4444" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>
+      </g>
     </g>`;
 }
 
@@ -50,7 +58,8 @@ const SHARED_CSS = `
 @keyframes f2{0%,52%{opacity:0}52.1%,76%{opacity:1}76.1%,100%{opacity:0}}
 @keyframes hop{0%,52%,76%,100%{transform:translateY(0)}64%{transform:translateY(-5px)}}
 @keyframes breathe{0%,100%{transform:translateY(0)}50%{transform:translateY(2px)}}
-@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-2px)}75%{transform:translateX(2px)}}
+@keyframes angryBody{0%,100%{transform:translate(0,0)}35%{transform:translate(-0.7px,-1.2px)}70%{transform:translate(0.7px,-0.6px)}}
+@keyframes angerPulse{0%,100%{transform:scale(0.76)}25%{transform:scale(1.26)}50%{transform:scale(0.88)}75%{transform:scale(1.22)}}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
 @keyframes p0{0%,32%{opacity:1}33.4%,100%{opacity:0}}
 @keyframes p1{0%,33.3%{opacity:0}33.4%,65.5%{opacity:1}66.7%,100%{opacity:0}}
@@ -61,7 +70,8 @@ const SHARED_CSS = `
 .f2{animation:f2 3.4s steps(1) infinite}
 .sp-happy{animation:hop 3.4s ease-in-out infinite}
 .sp-sleepy{animation:breathe 2.6s ease-in-out infinite}
-.sp-angry{animation:shake 0.36s steps(2) infinite}
+.sp-angry{animation:angryBody 1.3s ease-in-out infinite}
+.anger{animation:angerPulse 0.9s ease-in-out infinite}
 .bub{animation:bob 2.4s ease-in-out infinite}
 .p0{animation:p0 9.6s linear infinite}
 .p1{animation:p1 9.6s linear infinite}
